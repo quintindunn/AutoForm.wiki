@@ -1,1 +1,1 @@
-Welcome to the AutoForm wiki!
+### [Instillation](https://github.com/quintindunn/AutoForm/wiki/Install)
