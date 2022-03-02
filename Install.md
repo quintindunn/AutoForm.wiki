@@ -28,4 +28,5 @@ To be created...
 3. Press submit
 4. Go to the extension
 5. Click `Click to Open!`
+![](https://i.imgur.com/KMOjGVU.png)
 6. Never have to refill information for a resubmission again!
